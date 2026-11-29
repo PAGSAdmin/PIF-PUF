@@ -11,7 +11,7 @@ PIF (Population Impact Factor) is the numbered caseload watch: agency-counted sh
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 29 November 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the afternoon of 29 November 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,7 +20,7 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$95.44** (Friday close; residual from late-week moves). Day **275** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~6% of pre-crisis baseline; 7-day average ~5.0/day vs ~84.8). Residual incidents continue (IRGC mine claims, UKMTO projectile reports). Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations. No final decision on further U.S. action reported.
+   Brent near **$95.44** (Friday close; residual from late-week moves). Day **275** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~6% of pre-crisis baseline; 7-day average ~5.0/day vs ~84.8). Residual incidents continue (IRGC mine claims, UKMTO projectile reports; threat level SEVERE, further attacks highly likely). Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations. No final decision on further U.S. action reported.
 
 **Top Surfacing PUF**
 
@@ -32,7 +32,7 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
 **Positive PIF Spotlight**
 
-No new agency-counted positive this morning.
+No new agency-counted positive this afternoon.
 
 **Emerging PIF**
 
@@ -43,19 +43,19 @@ Discovery / tech / cure:
 - None within the 7-day freshness window.
 
 AI — the cultural fight:
-- Circulating: Meta Oversight Board study (released ~27–28 November) finds major AI chatbots more likely to refuse politically critical requests about restrictive governments (average 34% refusal in restrictive jurisdictions vs 14% in permissive ones). Artist copyright pushback continues (Kate Bush, Grace Jones and ~7,000 creatives urging Australia not to weaken copyright for AI training; ~24 November, still circulating). Residual core framing still referenced: machines are tools, not persons; decisions affecting human life, freedom and the use of force must remain under effective human oversight; AI must be “disarmed”; future of AI is not pre-determined; technologies must serve the common good rather than a privileged few.
+- Circulating: Meta Oversight Board study (released ~27–28 November) finds major AI chatbots more likely to refuse politically critical requests about restrictive governments (average 34% refusal in restrictive jurisdictions vs 14% in permissive ones). Artist copyright pushback continues (artists deleting Instagram/Facebook accounts over Meta AI scraping terms even after indefinite pause; Kate Bush, Grace Jones and ~7,000 creatives urging Australia not to weaken copyright for AI training; ~24 November, still circulating). Residual core framing still referenced: machines are tools, not persons; decisions affecting human life, freedom and the use of force must remain under effective human oversight; AI must be “disarmed”; future of AI is not pre-determined; technologies must serve the common good rather than a privileged few.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Partly sunny to increasing clouds, high near **56–58°F**, southwest winds 5–10 mph. Rain expected tonight into Monday morning. Residual power outages from Thursday’s nor’easter continue to decline (Monmouth County low hundreds or less as of afternoon; JCP&L targeting full restoration in coastal areas by late Sunday). No tropical system.
+Cloudy, currently ~**51°F**, humidity high, southwest winds 5–10 mph. High near **57°F**. Rain expected tonight into Monday morning. Residual power outages from Thursday’s nor’easter continue to decline sharply (Monmouth County ~200–300 customers remaining as of mid-afternoon; JCP&L targeting full restoration in coastal areas by late Sunday). No tropical system.
 
 **What changed since yesterday**
 
-Hormuz: day 275; Brent residual ~$95; traffic ~6% baseline (7-day avg ~5.0/day). Trump-Xi-Putin joint statement aftermath. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola updated to latest ECDC cut (**12,021** / **5,904**). AI lane current circulating items (Meta Oversight Board study + artist copyright pushback). Markets closed (27 Nov residual: S&P +1.60%). Hazard: Thanksgiving nor’easter residual recovery (outages declining; NHC no cyclone).
+Afternoon refresh. Hormuz: day 275; Brent residual ~$95; traffic ~6% baseline (7-day avg ~5.0/day); threat SEVERE. No new agency-counted national caseload overtaking top-block. Trump-Xi-Putin joint statement aftermath. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola updated to latest ECDC cut (**12,021** / **5,904**). AI lane current circulating items (Meta Oversight Board study + artist copyright pushback). Markets closed (27 Nov residual: S&P +1.60%). Hazard: Thanksgiving nor’easter residual recovery (Monmouth outages further declined to low hundreds; NHC no cyclone).
 
 **Signal vs Noise note**
 
-U.S. homepages: Hormuz/oil with residual incidents; Trump-Xi-Putin summit aftermath and AI market residual dominate political/economic coverage. East Coast nor’easter residual power restoration. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
+U.S. homepages: Hormuz/oil with residual incidents still dominate. Residual coverage of LA magnitude 5.0 earthquake (Saturday; aftershocks, no major damage/injuries reported) and United Fidelity Bank seizure (Friday; residual). Trump-Xi-Putin summit aftermath and AI market residual. East Coast nor’easter residual power restoration (declining). FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
 
 **PIF — still open, platforms moved on**
 

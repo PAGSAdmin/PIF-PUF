@@ -24,11 +24,11 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
 **Top Surfacing PUF**
 
-- **Politics**: Aftermath of Trump-Xi-Putin trilateral in Shenzhen (19 November): joint peace declaration reaffirming a nuclear war cannot be won and must never be fought; pledges on energy flows, UN reform, and oil supply. Limited concrete progress reported on Ukraine or Iran. Midterms aftermath continues. Hormuz/oil still dominates platforms. Congress returns ahead of Nvidia hearings.
-- **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet. U.S. non-emergency departure order for Saudi Arabia remains in effect. Interim rule limiting China’s indirect access to U.S. AI technology via third-country data centers remains in force.
+- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (ship fires near Oman, residual mine claims, IRGC activity). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake (Saturday; aftershocks, no major damage/injuries reported) and United Fidelity Bank seizure (Friday). Giving Tuesday charity focus circulating. Platforms not discussing China-related items.
+- **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet. U.S. non-emergency departure order for Saudi Arabia remains in effect.
 - **Understanding**: Hormuz flows recovered in volume but traffic severely restricted. Brent residual near $90–92. Brooklyn collapse residual investigation (DA criminal probe open). New Orleans residual. Ebola latest agency cut (ECDC as of 25/26 November, data to ~24 November): DRC **12,021** confirmed cases, **5,904** deaths (DRC government figures residual higher).
   - **Markets**: Markets open. Residual narrative from the AI-driven selloff continues. On 27 November (Black Friday half-day): S&P 500 +1.60% to 7,297.49, Nasdaq +2.31% to 24,129.50, Dow +1.18% to 50,774.94. Broader AI valuation concerns persist. Brent near $90–92.
-- **Fun**: WNBA Finals continue.
+- **Fun**: WNBA Finals continue. Giving Tuesday and Happy New Month circulating.
 
 **Positive PIF Spotlight**
 
@@ -51,11 +51,11 @@ Mostly clear, currently ~**40°F**, high near **49°F**. Light winds. Residual p
 
 **What changed since yesterday**
 
-Hormuz: day 277; Brent trading near $90–92; traffic ~7% baseline (7-day avg ~5.6–5.9/day); residual incidents (IRGC mine claims). No new agency-counted national caseload overtaking top-block. Trump-Xi-Putin joint statement aftermath. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane current circulating items. Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclone).
+Hormuz: day 277; Brent trading near $90–92; traffic ~7% baseline (7-day avg ~5.6–5.9/day); residual incidents (IRGC mine claims). No new agency-counted national caseload overtaking top-block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane current circulating items. Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclone). PUF refreshed: China-related items removed as platforms not discussing them.
 
 **Signal vs Noise note**
 
-U.S. homepages: Hormuz/oil with residual incidents still dominate. Residual coverage of LA magnitude 5.0 earthquake (Saturday; aftershocks, no major damage/injuries reported) and United Fidelity Bank seizure (Friday; residual). Trump-Xi-Putin summit aftermath and AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
+U.S. homepages: Hormuz/oil with residual incidents still dominate. Residual coverage of LA magnitude 5.0 earthquake (Saturday; aftershocks, no major damage/injuries reported) and United Fidelity Bank seizure (Friday; residual). AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead. Platforms not circulating China items.
 
 **PIF — still open, platforms moved on**
 

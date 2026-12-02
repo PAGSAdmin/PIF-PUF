@@ -46,10 +46,12 @@ The watch is the shocks and debates that dominate U.S. platforms that day, plus 
 
 PIF is listed in two places:
 
-- **On the platforms today** — counted events that are top news items overall on U.S. platforms that morning (national homepages, major wires, broad platform attention). A small caseload still belongs here if it is actually dominating U.S. feeds. Purely local recovery, reopening logistics, or follow-through that no longer drives national platform attention does not stay in this block; it moves to still-open. This block sits at the top of the page.
+- **On the platforms today** — counted events that are top news items overall on U.S. platforms that morning (national homepages, major wires, broad platform attention). Multiple numbered PIFs coexist here; there is no sole-lead rule that excludes other qualifying caseload. A small caseload still belongs here if it is actually dominating U.S. feeds. Purely local recovery, reopening logistics, or follow-through that no longer drives national platform attention does not stay in this block; it moves to still-open. This block sits at the top of the page.
 - **Still open, platforms moved on** — events whose official table has not closed, even when the feeds have gone quiet or narrowed to local coverage. Each line carries a Cat 1–5 mark. A new headline does not push these files off the page. This roster sits near the bottom, immediately before Story duration.
 
 A file can move from one list to the other as the feeds change. Silence is not closure. A file leaves the page only when the responsible agency has closed the caseload. A closed watch does not stay written as if it were still open.
+
+**Weather and hazard events.** A named storm, nor’easter, or multi-state weather event with an agency-counted outage, landfall, or disruption table (power customers, injuries, evacuations, or equivalent official count) that is present on U.S. platforms is a numbered PIF in the top block for as long as that caseload meets the platform-presence test. It is not parked only in Emerging Hazard or Local Filter. Emerging Hazard is reserved for watches or outlooks before a counted table exists. Once residual recovery is largely complete and platforms have moved on (residual threshold: two mornings without leading presence or new updates), the file moves to still-open or closed.
 
 **Positive PIF** is the counted good in those same files: people rescued, recovered, found, or an outbreak closed. The number has to come from an agency table. Default is a refresh of the positive side of the still-open roster (rescued / recovered / discharged counts + the date of the agency cut). A new one-off spotlight only when an agency publishes a counted good that morning. If no new agency-counted positive has appeared since the previous morning, say so in one line and do not reuse an earlier item. A prize list names the laureate the day it is announced and stays through the announcement week. It comes off a week after the last prize.
 
@@ -60,7 +62,7 @@ A file can move from one list to the other as the feeds change. Silence is not c
 - **AI** — where PUF meets PIF. The political fight belongs here when it is the live contest over systems that already touch large populations. So do named desks, outages with a public incident table, and tools or trials that would touch people if they scale. AI does not get a Cat 1–5 mark unless there is a counted caseload (deaths, displaced, patients, users on an official table). Until then it stays in this lane, not in the numbered PIF blocks. Only a contest or desk action from the last 72 hours. If nothing new, write “None this morning.”
 
 **Platform metrics** (locked):
-- Daily checklist for top-block decisions: confirm agency-counted, national platform dominance or previous-day still receiving national coverage, not purely local.
+- Daily checklist for top-block decisions: confirm agency-counted, national platform dominance or previous-day still receiving national coverage, not purely local. Multiple qualifying files coexist.
 - Residual threshold: move to still-open after 2 mornings without leading presence or new updates.
 - Optional light quantitative layer: platform-days or 24h volume note may be added as context, never as a ranking factor.
 

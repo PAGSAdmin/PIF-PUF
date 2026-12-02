@@ -24,7 +24,7 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
 **Top Surfacing PUF**
 
-- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (new UKMTO projectile report on LNG tanker, residual mine claims). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Platforms circulating Good Wednesday, Hump Day, Warren Buffett / Berkshire Hathaway, John Wayne, residual USAID / Schumer items. Platforms not discussing China-related items.
+- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (new UKMTO projectile report on LNG tanker, residual mine claims). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Platforms circulating Good Wednesday, Hump Day, Warren Buffett / Berkshire Hathaway, John Wayne, residual USAID / Schumer items.
 - **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet. U.S. non-emergency departure order for Saudi Arabia remains in effect.
 - **Understanding**: Hormuz flows recovered in volume but traffic severely restricted. Brent trading near $95–96. Brooklyn collapse residual investigation (DA criminal probe open). New Orleans residual. Ebola latest agency cut (ECDC as of 25/26 November, data to ~24 November): DRC **12,021** confirmed cases, **5,904** deaths (DRC government figures residual higher).
   - **Markets**: Markets open. Residual narrative from the AI-driven selloff continues. Broader AI valuation concerns persist. Brent near $95–96.
@@ -51,11 +51,11 @@ Sunny, currently ~**38–40°F**, high near **50°F**. Light winds. Residual pow
 
 **What changed since yesterday**
 
-Hormuz: day 278; Brent trading near $95–96; traffic ~8% baseline (7-day avg ~6.4–6.6/day); new UKMTO Warning 229-26 (LNG tanker struck by unknown projectile outbound, crew safe). No new agency-counted national caseload overtaking top-block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane current circulating items. Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclones). PUF refreshed to current platform topics (Good Wednesday, Warren Buffett, residual politics); China items remain absent as platforms not discussing them.
+Hormuz: day 278; Brent trading near $95–96; traffic ~8% baseline (7-day avg ~6.4–6.6/day); new UKMTO Warning 229-26 (LNG tanker struck by unknown projectile outbound, crew safe). No new agency-counted national caseload overtaking top-block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane current circulating items. Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclones).
 
 **Signal vs Noise note**
 
-U.S. homepages: Hormuz/oil with residual incidents (new UKMTO projectile report) still dominate. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead. Platforms circulating Good Wednesday / Hump Day / Warren Buffett / Berkshire Hathaway and residual politics; not circulating China items.
+U.S. homepages: Hormuz/oil with residual incidents (new UKMTO projectile report) still dominate. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
 
 **PIF — still open, platforms moved on**
 

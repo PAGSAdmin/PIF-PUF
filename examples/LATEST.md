@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 2 December 2026
+# Daily reading — 3 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 2 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 3 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent trading near **$95–96**. Day **278** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~6.4–6.6/day vs ~84.8). New UKMTO Warning 229-26: verified report of an LNG tanker struck by an unknown projectile whilst transiting outbound the Strait of Hormuz; crew reported safe; damage and environmental assessment underway. Residual incidents continue (IRGC claims of tankers hit by naval mines). Threat level SEVERE, further attacks highly likely. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations. No final decision on further U.S. action reported.
+   Brent trading near **$93–95**. Day **279** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~6.6–6.7/day vs ~84.8). Residual UKMTO Warning 229-26: verified report of an LNG tanker struck by an unknown projectile whilst transiting outbound the Strait of Hormuz; crew reported safe; damage and environmental assessment underway. Residual incidents continue (IRGC claims of tankers hit by naval mines). Threat level SEVERE, further attacks highly likely. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations. No final decision on further U.S. action reported.
 
 **Top Surfacing PUF**
 
-- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (new UKMTO projectile report on LNG tanker, residual mine claims). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Platforms circulating Good Wednesday, Hump Day, Warren Buffett / Berkshire Hathaway, John Wayne, residual USAID / Schumer items.
+- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (UKMTO 229-26 LNG tanker projectile residual, residual mine claims). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Platforms circulating Good Thursday, Happy Friday Eve, Cloudflare residual, residual USAID / Schumer items.
 - **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet. U.S. non-emergency departure order for Saudi Arabia remains in effect.
-- **Understanding**: Hormuz flows recovered in volume but traffic severely restricted. Brent trading near $95–96. Brooklyn collapse residual investigation (DA criminal probe open). New Orleans residual. Ebola latest agency cut (ECDC as of 25/26 November, data to ~24 November): DRC **12,021** confirmed cases, **5,904** deaths (DRC government figures residual higher).
-  - **Markets**: Markets open. Residual narrative from the AI-driven selloff continues. Broader AI valuation concerns persist. Brent near $95–96.
-- **Fun**: WNBA Finals continue. Good Wednesday, Hump Day, #NatureWill, Natura-1 circulating.
+- **Understanding**: Hormuz flows recovered in volume but traffic severely restricted. Brent trading near $93–95. Brooklyn collapse residual investigation (DA criminal probe open). New Orleans residual. Ebola latest agency cut (ECDC as of 25/26 November, data to ~24 November): DRC **12,021** confirmed cases, **5,904** deaths (DRC government figures residual higher).
+  - **Markets**: Markets open. Residual narrative from the AI-driven selloff continues. Broader AI valuation concerns persist. Brent near $93–95.
+- **Fun**: WNBA Finals continue. Good Thursday, Happy Friday Eve, JUNGKOOK circulating.
 
 **Positive PIF Spotlight**
 
@@ -47,15 +47,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Sunny, currently ~**38–40°F**, high near **50°F**. Light winds. Residual power outages from Thursday’s nor’easter essentially cleared. No tropical system.
+Mostly sunny, currently ~**39–43°F**, high near **56°F**. Light southwest winds. Residual power outages from Thursday’s nor’easter essentially cleared. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz: day 278; Brent trading near $95–96; traffic ~8% baseline (7-day avg ~6.4–6.6/day); new UKMTO Warning 229-26 (LNG tanker struck by unknown projectile outbound, crew safe). No new agency-counted national caseload overtaking top-block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane current circulating items. Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclones).
+Hormuz: day 279; Brent trading near $93–95; traffic ~8% baseline (7-day avg ~6.6–6.7/day); residual UKMTO Warning 229-26 (LNG tanker struck by unknown projectile outbound, crew safe). No new agency-counted national caseload in the top block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane current circulating items. Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclones).
 
 **Signal vs Noise note**
 
-U.S. homepages: Hormuz/oil with residual incidents (new UKMTO projectile report) still dominate. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
+U.S. homepages: Hormuz/oil with residual incidents (UKMTO 229-26 residual) still dominate. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
 
 **PIF — still open, platforms moved on**
 

@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 3 December 2026
+# Daily reading — 4 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 3 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 4 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent trading near **$93–95**. Day **279** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~6.6–6.7/day vs ~84.8). Residual UKMTO Warning 229-26: verified report of an LNG tanker struck by an unknown projectile whilst transiting outbound the Strait of Hormuz; crew reported safe; damage and environmental assessment underway. Residual incidents continue (IRGC claims of tankers hit by naval mines). Threat level SEVERE, further attacks highly likely. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations. No final decision on further U.S. action reported.
+   Brent residual near **$93–95**. Day **280** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% or less of pre-crisis baseline; 7-day average ~6.4–6.7/day vs ~84.8). 0 AIS-visible commercial crossings so far today. Residual UKMTO Warning 229-26: verified report of an LNG tanker struck by an unknown projectile whilst transiting outbound the Strait of Hormuz; crew reported safe; damage and environmental assessment underway. Residual incidents continue (IRGC claims of tankers hit by naval mines). Threat level SEVERE, further attacks highly likely. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations. No final decision on further U.S. action reported.
 
 **Top Surfacing PUF**
 
-- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (UKMTO 229-26 LNG tanker projectile residual, residual mine claims). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Platforms circulating Good Thursday, Happy Friday Eve, Cloudflare residual, residual USAID / Schumer items. Residual circulation of Anthropic cryptography papers and post-quantum migration statements.
+- **Politics**: Residual Hormuz/oil incidents continue to circulate on platforms (UKMTO 229-26 LNG tanker projectile residual, residual mine claims). Midterms aftermath continues. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Platforms circulating sports residual (#ANTup, Rams, Mahomes, Chiefs, residual USAID / Schumer items). Residual circulation of Anthropic cryptography papers and post-quantum migration statements.
 - **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet. U.S. non-emergency departure order for Saudi Arabia remains in effect.
-- **Understanding**: Hormuz flows recovered in volume but traffic severely restricted. Brent trading near $93–95. Brooklyn collapse residual investigation (DA criminal probe open). New Orleans residual. Ebola latest agency cut (ECDC as of 25/26 November, data to ~24 November): DRC **12,021** confirmed cases, **5,904** deaths (DRC government figures residual higher).
-  - **Markets**: Markets open. Residual narrative from the AI-driven selloff continues. Broader AI valuation concerns persist. Brent near $93–95.
-- **Fun**: WNBA Finals continue. Good Thursday, Happy Friday Eve, JUNGKOOK circulating.
+- **Understanding**: Hormuz flows recovered in volume but traffic severely restricted. Brent residual near $93–95. Brooklyn collapse residual investigation (DA criminal probe open). New Orleans residual. Ebola latest agency cut (ECDC as of 25/26 November, data to ~24 November): DRC **12,021** confirmed cases, **5,904** deaths (DRC government figures residual higher).
+  - **Markets**: Markets open. Residual narrative from the AI-driven selloff continues. Broader AI valuation concerns persist. Brent residual near $93–95.
+- **Fun**: WNBA Finals continue. Sports residual circulating (#ANTup, Rams, Chiefs, Mahomes).
 
 **Positive PIF Spotlight**
 
@@ -43,19 +43,19 @@ Discovery / tech / cure:
 - None within the 7-day freshness window.
 
 AI — the cultural fight:
-- Circulating: Anthropic released theoretical papers (30 November) on lattice cryptography used in two new post-quantum standards (ML-KEM and ML-DSA). Unreleased models found a math approach that, on a future quantum computer of impossible size, could solve certain problems faster than previously known. Anthropic and independent reviewers state the results have no practical consequences for today’s security systems and do not break current encryption (RSA or the systems protecting websites, banks, or messages). Platforms are treating the result as an alarm; governments and companies (NSA, CISA, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and others) have used it to urge faster migration to the new standards. Meta Oversight Board study (released ~27–28 November) finds major AI chatbots more likely to refuse politically critical requests about restrictive governments (average 34% refusal in restrictive jurisdictions vs 14% in permissive ones). Artist copyright pushback continues (artists deleting Instagram/Facebook accounts over Meta AI scraping terms even after indefinite pause; Kate Bush, Grace Jones and ~7,000 creatives urging Australia not to weaken copyright for AI training; ~24 November, still circulating). Residual core framing still referenced: machines are tools, not persons; decisions affecting human life, freedom and the use of force must remain under effective human oversight; AI must be “disarmed”; future of AI is not pre-determined; technologies must serve the common good rather than a privileged few.
+- Residual circulating: Anthropic theoretical papers (30 November) on lattice cryptography used in two new post-quantum standards (ML-KEM and ML-DSA). Unreleased models found a math approach that, on a future quantum computer of impossible size, could solve certain problems faster than previously known. Anthropic and independent reviewers state the results have no practical consequences for today’s security systems and do not break current encryption (RSA or the systems protecting websites, banks, or messages). Platforms treated the result as an alarm; governments and companies (NSA, CISA, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and others) used it to urge faster migration to the new standards. Meta Oversight Board study (released ~27–28 November) finds major AI chatbots more likely to refuse politically critical requests about restrictive governments (average 34% refusal in restrictive jurisdictions vs 14% in permissive ones). Artist copyright pushback continues (artists deleting Instagram/Facebook accounts over Meta AI scraping terms even after indefinite pause; Kate Bush, Grace Jones and ~7,000 creatives urging Australia not to weaken copyright for AI training; ~24 November, still circulating). Residual core framing still referenced: machines are tools, not persons; decisions affecting human life, freedom and the use of force must remain under effective human oversight; AI must be “disarmed”; future of AI is not pre-determined; technologies must serve the common good rather than a privileged few.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Mostly sunny, currently ~**39–43°F**, high near **56°F**. Light southwest winds. Residual power outages from Thursday’s nor’easter essentially cleared. No tropical system.
+Mostly sunny residual, high near mid-50s. Light winds. Residual power outages from Thursday’s nor’easter essentially cleared. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz: day 279; Brent trading near $93–95; traffic ~8% baseline (7-day avg ~6.6–6.7/day); residual UKMTO Warning 229-26 (LNG tanker struck by unknown projectile outbound, crew safe). No new agency-counted national caseload in the top block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane updated with Anthropic theoretical lattice papers (no practical threat today; residual platform alarm and migration statements). Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclones).
+Hormuz: day 280; Brent residual near $93–95; traffic residual ~8% or less baseline (7-day avg ~6.4–6.7/day); 0 crossings so far today; residual UKMTO Warning 229-26 (LNG tanker struck by unknown projectile outbound, crew safe). No new agency-counted national caseload in the top block. Residual Hormuz circulating. FAA residual no longer dominating. New Orleans residual. Brooklyn residual. Florida Learjet residual. Spain residual. Bend residual local. Ebola residual (ECDC cut). AI lane residual Anthropic theoretical lattice papers (no practical threat today). Markets open. Hazard: Thanksgiving nor’easter residual recovery largely complete (Monmouth outages residual near zero; NHC no cyclones).
 
 **Signal vs Noise note**
 
-U.S. homepages: Hormuz/oil with residual incidents (UKMTO 229-26 residual) still dominate. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Residual Anthropic cryptography papers and post-quantum migration statements circulating as platform alarm. AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead.
+U.S. homepages: Hormuz/oil with residual incidents (UKMTO 229-26 residual) still dominate. Residual coverage of LA magnitude 5.0 earthquake and United Fidelity Bank seizure. Residual Anthropic cryptography papers and post-quantum migration statements. AI market residual. East Coast nor’easter residual power restoration essentially complete. FAA residual background. New Orleans residual investigation. Brooklyn residual. Florida Learjet residual. Spain residual recovery. Bend local recovery only. Ebola and smaller international files are not the lead. Sports residual circulating.
 
 **PIF — still open, platforms moved on**
 

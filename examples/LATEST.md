@@ -20,11 +20,11 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent trading near **$92**. Day **283** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~7.3/day vs ~84.8). 7 AIS-visible commercial crossings so far today. Residual UKMTO Warning 229-26: LNG tanker struck by unknown projectile outbound; crew safe. Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent trading near **$92**. Day **283** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8–9% of pre-crisis baseline; 7-day average ~7.3/day vs ~84.8). Residual UKMTO Warning 229-26 (LNG tanker struck outbound; crew safe). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Residual Hormuz/oil incidents (UKMTO 229-26). Platforms circulating sports residual (Steelers, Bills, Texans).
+- **Politics**: Residual Hormuz/oil incidents (UKMTO residuals). Platforms circulating sports residual (Steelers, Bills, Texans).
 - **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet.
 - **Understanding**: Hormuz traffic severely restricted. Brent near $92. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
   - **Markets**: Markets open. Residual AI valuation narrative. Brent near $92.
@@ -40,18 +40,20 @@ Hazard watch:
 - None. NHC: no tropical cyclones at this time.
 
 Discovery / tech / cure:
-- None within the 7-day freshness window.
+- OpenAI manuscripts (4 Dec) claim construction of exotic four-spheres that disprove the smooth 4D Poincaré conjecture (one route Lean-checked; independent verification pending, Nature).
+- Lattice strain in diamonds tunes silicon-vacancy defects for precision quantum sensors (SUTD, 7 Dec).
+- Residual: AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
 
 AI — the cultural fight:
 - Residual: Anthropic theoretical papers (30 Nov) on post-quantum lattice standards. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Meta chatbot refusal study residual. Artist copyright pushback residual.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Cloudy with residual rain, currently ~**65°F**, high near **66°F**. Windy. No tropical system.
+Cloudy with residual rain, currently ~**65°F**, high near **66°F** (morning peak before cold front). Windy (gusts possible to 40–50 mph). No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 283. Traffic residual ~8% baseline. Residual UKMTO 229-26. No new top-block caseload. Markets open.
+Hormuz Day 283. Traffic residual ~8–9% baseline. Residual UKMTO 229-26. Discovery lane refreshed with recent math/tech items. Markets open.
 
 **Signal vs Noise note**
 

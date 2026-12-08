@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 7 December 2026
+# Daily reading — 8 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 7 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 8 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent trading near **$92**. Day **283** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8–9% of pre-crisis baseline; 7-day average ~7.3/day vs ~84.8). Residual UKMTO Warning 229-26 (LNG tanker struck outbound; crew safe). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent trading near **$90**. Day **284** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~7.1/day vs ~84.8). Residual UKMTO Warning 238-26 (tankers struck, one LNG vessel fire; crew safe). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Residual Hormuz/oil incidents (UKMTO residuals). Platforms circulating sports residual (Steelers, Bills, Texans).
+- **Politics**: Residual Hormuz/oil incidents (UKMTO residuals). Platforms circulating sports residual (Cowboys).
 - **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet.
-- **Understanding**: Hormuz traffic severely restricted. Brent near $92. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Markets open. Residual AI valuation narrative. Brent near $92.
-- **Fun**: Sports residual circulating (Steelers, Bills).
+- **Understanding**: Hormuz traffic severely restricted. Brent near $90. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Markets open. Residual AI valuation narrative. Brent near $90.
+- **Fun**: Sports residual circulating (Cowboys). Anime residual (Jun Maeda, CLANNAD, Angel Beats).
 
 **Positive PIF Spotlight**
 
@@ -45,15 +45,15 @@ Discovery / tech / cure:
 - Residual: AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
 
 AI — the cultural fight:
-- Residual: Anthropic theoretical papers (30 Nov) on post-quantum lattice standards. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Meta chatbot refusal study residual. Artist copyright pushback residual.
+- Residual: Anthropic/OpenAI disclosures on cryptographic risks (post-quantum migration accelerated to H1 2027). No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback residual.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Cloudy with residual rain, currently ~**65°F**, high near **66°F** (morning peak before cold front). Windy (gusts possible to 40–50 mph). No tropical system.
+Sunny, currently ~**40°F**, high near **48°F**. Light winds. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 283. Traffic residual ~8–9% baseline. Residual UKMTO 229-26. Discovery lane refreshed with recent math/tech items. Markets open.
+Hormuz Day 284. Traffic residual ~8% baseline. Residual UKMTO 238-26. Brent near $90. Platforms sports/anime residual. Markets open.
 
 **Signal vs Noise note**
 

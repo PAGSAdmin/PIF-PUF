@@ -24,11 +24,11 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
 **Top Surfacing PUF**
 
-- **Politics**: Residual Hormuz/oil incidents (UKMTO residuals). Platforms circulating sports residual (Celtics, Grizzlies).
-- **Policies**: IEA remaining emergency oil releases. Continued pressure on Iranian shadow fleet.
-- **Understanding**: Hormuz traffic severely restricted. Brent near $91. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Markets open. Residual AI valuation narrative. Brent near $91.
-- **Fun**: Sports residual circulating (Celtics, Grizzlies, Isaiah Stewart). Residual entertainment (Injustice 3).
+- **Politics**: AOC announces 2028 Senate run (forgoing presidential bid). Senate / government funding deadline talks. Tax the Rich circulating. Hormuz remains background.
+- **Policies**: Potential short-term funding extension to avert Friday shutdown. Continued oil market pressure from Hormuz restrictions.
+- **Understanding**: Hormuz traffic severely restricted (~10–12% baseline). Brent near $91. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Markets open. AI valuation and crypto-risk narratives residual. Brent near $91.
+- **Fun**: Midweek greetings (Good Wednesday, Hump Day). Sports circulating (Celtics, Grizzlies, Isaiah Stewart, Tony Brothers, Cowboys). Entertainment (Frank Miller, Godzilla, Odette, Cinthia, Injustice 3).
 
 **Positive PIF Spotlight**
 
@@ -45,7 +45,7 @@ Discovery / tech / cure:
 - Residual: AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
 
 AI — the cultural fight:
-- Residual: Anthropic restricts models from crypto-breaking research; Microsoft calls for binding AI safety limits. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback residual.
+- Anthropic restricts models from crypto-breaking research; Microsoft calls for binding AI safety limits. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback residual.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
@@ -53,11 +53,11 @@ Sunny, currently ~**38°F**, high near **50°F**. Light winds. No tropical syste
 
 **What changed since yesterday**
 
-Hormuz Day 285. Traffic residual ~10–12% baseline. Residual UKMTO 238-26. Brent near $91. Platforms sports residual. Markets open.
+Hormuz Day 285. Traffic ~10–12% baseline. Residual UKMTO 238-26. Brent near $91. Platforms: midweek greetings, sports, entertainment, AOC Senate run. Markets open.
 
 **Signal vs Noise note**
 
-U.S. homepages: Hormuz residual still leads. Sports residual circulating. Residual files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Sports, entertainment, and midweek topics lead surface. Residual files background.
 
 **PIF — still open, platforms moved on**
 

@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 10 December 2026
+# Daily reading — 11 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the evening of 10 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 11 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,19 +20,19 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent trading near **$90**. Day **286** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~15% of pre-crisis baseline; 7-day average ~13/day vs ~84.8). Residual UKMTO Warning 238-26 (tankers struck, one LNG vessel fire; crew safe). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent trading near **$85** (down from $90.18 settle on 10 Dec). Day **287** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~16% of pre-crisis baseline; 7-day average ~13.6/day vs ~84.8; ~5 crossings so far today). UKMTO Warning 239-26 (11 Dec). Residual JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Netanyahu / Bibi circulating. Rubio. Senate / funding talks. Fed / FOMC rate discussion.
-- **Policies**: Potential short-term funding extension. Continued oil market pressure from Hormuz restrictions.
-- **Understanding**: Hormuz traffic severely restricted (~15% baseline). Brent near $90. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Markets open. AI valuation narrative. Brent near $90.
-- **Fun**: #TheGameAwards circulating. American Pie. Sports (Wake Forest, Arsenal, college/pro residual). Entertainment residual.
+- **Politics**: Gadi Eisenkot sworn in as Israeli PM (Knesset 58-50), ousting Netanyahu. Rubio residual. Fed rate hike residual.
+- **Policies**: Continued oil market pressure from Hormuz restrictions. Potential short-term funding residual.
+- **Understanding**: Hormuz traffic severely restricted (~16% baseline). Brent near $85. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Markets open. Brent lower near $85. AI valuation narrative residual.
+- **Fun**: #TheGameAwards / GOTY circulating. Injustice 3. Ace Attorney. Bioshock. Xbox. Sports (Pelicans, Nets, Vikings). Palestine. Punch / Good Friday residual.
 
 **Positive PIF Spotlight**
 
-No new agency-counted positive this evening.
+No new agency-counted positive this morning.
 
 **Emerging PIF**
 
@@ -49,15 +49,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Mostly sunny, high near **55°F**. Chance of showers tonight. Light winds. No tropical system.
+Mostly cloudy, high near **49–50°F**. Slight chance of showers. Northwest wind 5–15 mph. Coastal Flood Advisory for Jersey Shore until 1 p.m. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 286. Traffic residual ~15% baseline. Residual UKMTO 238-26 / JMIC 121. Brent near $90. Platforms: Netanyahu/Rubio/Fed, Game Awards, sports. Markets open.
+Hormuz Day 287. Traffic residual ~16% baseline. UKMTO Warning 239-26. Brent lower near $85. Platforms: Eisenkot/Netanyahu transition, Game Awards, sports. Markets open.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Politics (Netanyahu, Rubio, Fed) and entertainment/sports lead surface. Residual files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Politics (Eisenkot ousting Netanyahu) and entertainment/sports/Game Awards lead surface. Residual files background.
 
 **PIF — still open, platforms moved on**
 

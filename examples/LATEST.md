@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 9 December 2026
+# Daily reading — 10 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 9 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the evening of 10 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,19 +20,19 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent trading near **$91**. Day **285** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10–12% of pre-crisis baseline; 7-day average ~9.9/day vs ~84.8). Residual UKMTO Warning 238-26 (tankers struck, one LNG vessel fire; crew safe). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent trading near **$90**. Day **286** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~15% of pre-crisis baseline; 7-day average ~13/day vs ~84.8). Residual UKMTO Warning 238-26 (tankers struck, one LNG vessel fire; crew safe). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: AOC announces 2028 Senate run (forgoing presidential bid). Senate / government funding deadline talks. Tax the Rich circulating. Hormuz remains background.
-- **Policies**: Potential short-term funding extension to avert Friday shutdown. Continued oil market pressure from Hormuz restrictions.
-- **Understanding**: Hormuz traffic severely restricted (~10–12% baseline). Brent near $91. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Markets open. AI valuation and crypto-risk narratives residual. Brent near $91.
-- **Fun**: Midweek greetings (Good Wednesday, Hump Day). Sports circulating (Celtics, Grizzlies, Isaiah Stewart, Tony Brothers, Cowboys). Entertainment (Frank Miller, Godzilla, Odette, Cinthia, Injustice 3).
+- **Politics**: Netanyahu / Bibi circulating. Rubio. Senate / funding talks. Fed / FOMC rate discussion.
+- **Policies**: Potential short-term funding extension. Continued oil market pressure from Hormuz restrictions.
+- **Understanding**: Hormuz traffic severely restricted (~15% baseline). Brent near $90. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Markets open. AI valuation narrative. Brent near $90.
+- **Fun**: #TheGameAwards circulating. American Pie. Sports (Wake Forest, Arsenal, college/pro residual). Entertainment residual.
 
 **Positive PIF Spotlight**
 
-No new agency-counted positive this morning.
+No new agency-counted positive this evening.
 
 **Emerging PIF**
 
@@ -45,19 +45,19 @@ Discovery / tech / cure:
 - Residual: AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
 
 AI — the cultural fight:
-- Anthropic restricts models from crypto-breaking research; Microsoft calls for binding AI safety limits. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback residual.
+- Residual: Anthropic/OpenAI safety and crypto-risk disclosures. Anthropic Claude Duet general availability. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback residual.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Sunny, currently ~**38°F**, high near **50°F**. Light winds. No tropical system.
+Mostly sunny, high near **55°F**. Chance of showers tonight. Light winds. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 285. Traffic ~10–12% baseline. Residual UKMTO 238-26. Brent near $91. Platforms: midweek greetings, sports, entertainment, AOC Senate run. Markets open.
+Hormuz Day 286. Traffic residual ~15% baseline. Residual UKMTO 238-26 / JMIC 121. Brent near $90. Platforms: Netanyahu/Rubio/Fed, Game Awards, sports. Markets open.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Sports, entertainment, and midweek topics lead surface. Residual files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Politics (Netanyahu, Rubio, Fed) and entertainment/sports lead surface. Residual files background.
 
 **PIF — still open, platforms moved on**
 

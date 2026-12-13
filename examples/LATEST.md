@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 12 December 2026
+# Daily reading — 13 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the afternoon of 12 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 13 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,7 +20,7 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$85** (settled $84.77 on 11 Dec). Day **288** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~17% of pre-crisis baseline; 7-day average ~14.3/day vs ~84.8; 6 crossings so far today). Residual UKMTO Warning 239-26 (11 Dec). Residual JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$85** (settled $84.77 on 11 Dec). Day **289** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~17% of pre-crisis baseline; 7-day average ~14.4/day vs ~84.8; 3 crossings so far today). Residual UKMTO Warning 239-26 (11 Dec). Residual JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
@@ -28,11 +28,11 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 - **Policies**: Continued oil market pressure from Hormuz restrictions.
 - **Understanding**: Hormuz traffic severely restricted (~17% baseline). Brent near $85. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
   - **Markets**: Markets closed (weekend). Brent near $85. AI valuation narrative residual.
-- **Fun**: #Wrestlepalooza circulating. Punk. Go Navy. Good Saturday. #Caturday. Wrestling (Gunther, Gable). Sports residual (Isak, Wirtz). Game Awards residual.
+- **Fun**: Good Sunday circulating. El 12. #INDvsSL. #UFC335. Lazio. Vancouver. Sports residual. Wrestling residual.
 
 **Positive PIF Spotlight**
 
-No new agency-counted positive this afternoon.
+No new agency-counted positive this morning.
 
 **Emerging PIF**
 
@@ -49,15 +49,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Sunny, high near **48°F**. Northwest wind 5–15 mph. Increasing clouds tonight. No tropical system. Stronger rain/wind system expected Monday.
+Mostly sunny to increasing clouds, high near **56–57°F**. Light south wind. No tropical system. Stronger rain and wind system expected Monday (gusts possible near coast).
 
 **What changed since yesterday**
 
-Hormuz Day 288. Traffic residual ~17% baseline. Residual UKMTO 239-26 / JMIC 121. Brent near $85. Platforms: Wrestlepalooza, wrestling, sports residual. Markets closed.
+Hormuz Day 289. Traffic residual ~17% baseline. Residual UKMTO 239-26 / JMIC 121. Brent near $85. Platforms: Good Sunday, UFC, sports. Markets closed.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment/wrestling and sports lead surface. Residual files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment, sports and Sunday vibes lead surface. Residual files background.
 
 **PIF — still open, platforms moved on**
 

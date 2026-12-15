@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 14 December 2026
+# Daily reading — 15 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 14 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 15 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$85**. Day **290** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~16% of pre-crisis baseline; 7-day average ~14.0/day vs ~84.8; 5 crossings so far today). Residual UKMTO Warning 239-26 (11 Dec). Residual JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$84–85**. Day **291** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~17% of pre-crisis baseline; 7-day average ~14.3/day vs ~84.8; 5 crossings so far today). Residual UKMTO Warning 239-26 (11 Dec). Residual JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
 - **Politics**: Residual Eisenkot/Netanyahu transition. Rubio residual.
 - **Policies**: Continued oil market pressure from Hormuz restrictions.
-- **Understanding**: Hormuz traffic severely restricted (~16% baseline). Brent near $85. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Brent near $85. AI valuation narrative residual.
-- **Fun**: Packers circulating. Matt LaFleur. Josh Allen. Bills. #WWERaw. Good Monday. Chivas. Sports residual.
+- **Understanding**: Hormuz traffic severely restricted (~17% baseline). Brent near $84–85. Ebola residual (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Brent near $84–85. AI valuation narrative residual.
+- **Fun**: #PixVerseV7 circulating. Good Tuesday. #AvengersDoomsday. Embiid. Metcalf. Sports residual. John Cena residual.
 
 **Positive PIF Spotlight**
 
@@ -49,15 +49,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Rain expected, high near **62–64°F**. Breezy to windy, southeast winds increasing, gusts possible 40–50 mph near coast. Wind Advisory in effect. No tropical system. Stronger rain and wind system today.
+Rain and possible thunderstorms, high near **65°F**. South wind. Cooler and windier Wednesday. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 290. Traffic residual ~16% baseline. Residual UKMTO 239-26 / JMIC 121. Brent near $85. Platforms: Packers, NFL, WWE. Local rain/wind system.
+Hormuz Day 291. Traffic residual ~17% baseline. Residual UKMTO 239-26 / JMIC 121. Brent near $84–85. Platforms: PixVerse, Avengers, sports. Local rain system continuing.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Sports and entertainment lead surface. Residual files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment, AI tools and sports lead surface. Residual files background.
 
 **PIF — still open, platforms moved on**
 

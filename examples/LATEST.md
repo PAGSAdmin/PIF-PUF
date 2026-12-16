@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 15 December 2026
+# Daily reading — 16 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 15 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 16 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,18 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$84–85**. Day **291** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~17% of pre-crisis baseline; 7-day average ~14.3/day vs ~84.8; 5 crossings so far today). Latest UKMTO Warning 245-26 (15 Dec, attack on tanker in Strait of Hormuz). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
-
-2) **JFK ground collision (El Al / Endeavor)** → **Cat 2**  
-   Early 15 December: tails of El Al Flight 8 (to Tel Aviv) and Endeavor Air / Delta Connection Flight 5264 (to Buffalo) made contact on the terminal ramp at JFK while the El Al was being pushed back. **3** minor injuries (declined treatment). ~310 passengers total. FAA investigating. Airport returned to normal operations. Platforms: JFK Airport circulating.
+   Brent near **$84–85**. Day **292** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~11% of pre-crisis baseline; 7-day average ~9.0/day vs ~84.8; 3 crossings so far today). Latest UKMTO Warning 245-26 (15 Dec, attack on tanker in Strait of Hormuz). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: JFK collision. Eisenkot/Netanyahu transition. Rubio.
-- **Policies**: Continued oil market pressure from Hormuz restrictions. FAA investigation into JFK ground incident.
-- **Understanding**: Hormuz traffic severely restricted (~17% baseline). Brent near $84–85. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+- **Politics**: Eisenkot/Netanyahu transition. Rubio.
+- **Policies**: Continued oil market pressure from Hormuz restrictions.
+- **Understanding**: Hormuz traffic severely restricted (~11% baseline). Brent near $84–85. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
   - **Markets**: Brent near $84–85. AI valuation narrative.
-- **Fun**: #PixVerseV7 circulating. Good Tuesday. #AvengersDoomsday. Embiid. Metcalf. Sports. John Cena.
+- **Fun**: Good Wednesday circulating. Hump Day. Jokic. Tamara. Bucky Irving. Ja Morant. Dune 3. Sports.
 
 **Positive PIF Spotlight**
 
@@ -48,21 +45,24 @@ Discovery / tech / cure:
 - AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
 
 AI — the cultural fight:
-- Anthropic/OpenAI safety and crypto-risk disclosures. Anthropic Claude Duet general availability. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback. #PixVerseV7 surface.
+- Anthropic/OpenAI safety and crypto-risk disclosures. Anthropic Claude Duet general availability. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Rain and possible thunderstorms, high near **65°F**. South wind. Cooler and windier Wednesday. No tropical system.
+Chance of showers early, becoming mostly sunny, high near **47–49°F**. Breezy to windy, west winds, gusts possible 40–45 mph. Wind Advisory in effect. Cooler. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 291. Traffic ~17% baseline. Latest UKMTO Warning 245-26. Brent near $84–85. New: JFK ground collision (El Al / Endeavor tails, 3 minor injuries). Platforms: JFK Airport, PixVerse, Avengers, sports. Local rain system continuing.
+Hormuz Day 292. Traffic ~11% baseline. Latest UKMTO Warning 245-26. Brent near $84–85. Platforms: Good Wednesday, Hump Day, Jokic, sports. JFK collision no longer leading surface. Local cooler and windy.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. JFK collision, entertainment, AI tools and sports lead surface today. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment, sports and Wednesday vibes lead surface today. Open files background.
 
 **PIF — still open, platforms moved on**
+
+2) **JFK ground collision (El Al / Endeavor)** → **Cat 2**  
+   Early 15 December: tails of El Al Flight 8 (to Tel Aviv) and Endeavor Air / Delta Connection Flight 5264 (to Buffalo) made contact on the terminal ramp at JFK while the El Al was being pushed back. **3** minor injuries (declined treatment). ~310 passengers total. FAA investigating. Airport returned to normal operations.
 
 3) **Nationwide FAA ground stop** → **Cat 3** + **! EMERGENCY WARNING**  
    Friday 13 November: nationwide ground stop for all departing U.S. flights (telecommunications/radar overload). Issued ~3:54 p.m. ET, lifted ~8:15 p.m. ET. Thousands of cancellations. Recovery complete; investigation ongoing.

@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 17 December 2026
+# Daily reading — 18 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the evening of 17 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 18 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,19 +20,19 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$89** (up on the day). Day **293** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (11 crossings on 17 Dec; 7-day average still well below pre-crisis baseline of ~84.8/day). Latest UKMTO Warning 252-26 (17 Dec, tanker struck by unknown projectile outbound in Strait of Hormuz; crew safe). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Multiple tanker strikes reported across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$89**. Day **294** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~11% of pre-crisis baseline; 7-day average ~9.3/day vs ~84.8; 6 crossings so far today). Latest UKMTO Warning 252-26 (17 Dec, tanker struck by unknown projectile outbound in Strait of Hormuz; crew safe). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Epstein circulating. Congress. Massie. Lutnick. Senate. Tommy Tuberville. DOJ. Maxwell. Bill Clinton.
+- **Politics**: Epstein still circulating. Massie. Lutnick.
 - **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
-- **Understanding**: Hormuz traffic severely restricted. Brent near $89. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+- **Understanding**: Hormuz traffic severely restricted (~11% baseline). Brent near $89. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
   - **Markets**: Brent near $89. AI valuation narrative.
-- **Fun**: #AvengersDoomsday. Kawhi. Sports. ApesHaveFun.
+- **Fun**: #AvengersDoomsday circulating. Secret Wars. Chargers. Thor. Dune 3. Ethan. Sports. Good Friday.
 
 **Positive PIF Spotlight**
 
-No new agency-counted positive this evening.
+No new agency-counted positive this morning.
 
 **Emerging PIF**
 
@@ -49,15 +49,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Sunny, high near **43–44°F**. Light winds. Clearer and cooler. No tropical system.
+Mostly sunny, high near **46–50°F**. Light winds. Clearer. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 293. Traffic still severely restricted (11 crossings today). Latest UKMTO Warning 252-26. Brent near $89 on tanker attack reports. Platforms: Epstein, Congress, Massie dominate. Local sunny and cooler.
+Hormuz Day 294. Traffic still severely restricted (6 crossings so far today). Latest UKMTO Warning 252-26. Brent near $89. Platforms: #AvengersDoomsday, Secret Wars, Chargers, sports lead. Epstein still present but not dominating. Local mostly sunny.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Politics (Epstein files / Congress) lead surface today. Entertainment and sports secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment (Avengers), sports and Friday vibes lead surface today. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

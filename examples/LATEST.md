@@ -30,10 +30,6 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
   - **Markets**: 17 Dec surge — S&P 500 +3.19% (~7,197), Nasdaq +4.14% (~24,420), Dow +2.21% (+1,057). AI/chip-led (Nvidia ~+12%). Circulating. Brent near $89. AI valuation narrative.
 - **Fun**: Good Friday circulating. RED Friday. #AvengersDoomsday. Secret Wars. Chargers. Thor. Loki. Steve Rogers. Dune 3. Sports. Happy Friyay.
 
-**Positive PIF Spotlight**
-
-No new agency-counted positive this morning.
-
 **Emerging PIF**
 
 Hazard watch:

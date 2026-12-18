@@ -51,9 +51,9 @@ PIF is listed in two places:
 
 A file can move from one list to the other as the feeds change. Silence is not closure. A file leaves the page only when the responsible agency has closed the caseload. A closed watch does not stay written as if it were still open.
 
-**Weather and hazard events.** A named storm, nor’easter, or multi-state weather event with an agency-counted outage, landfall, or disruption table (power customers, injuries, evacuations, or equivalent official count) that is present on U.S. platforms is a numbered PIF in the top block for as long as that caseload meets the platform-presence test. It is not parked only in Emerging Hazard or Local Filter. Emerging Hazard is reserved for watches or outlooks before a counted table exists. Once residual recovery is largely complete and platforms have moved on (residual threshold: two mornings without leading presence or new updates), the file moves to still-open or closed.
+**Weather and hazard events.** A named storm, nor’easter, or multi-state weather event with an agency-counted outage, landfall, or disruption table (power customers, injuries, evacuations, or equivalent official count) that is present on U.S. platforms is a numbered PIF in the top block for as long as that caseload meets the platform-presence test. It is not parked only in Emerging Hazard or Local Filter. Emerging Hazard is reserved for watches or outlooks before a counted table exists. Once recovery is largely complete and platforms have moved on (threshold: two mornings without leading presence or new updates), the file moves to still-open or closed.
 
-**Positive PIF** is the counted good in those same files: people rescued, recovered, found, or an outbreak closed. The number has to come from an agency table. Default is a refresh of the positive side of the still-open roster (rescued / recovered / discharged counts + the date of the agency cut). A new one-off spotlight only when an agency publishes a counted good that morning. If no new agency-counted positive has appeared since the previous morning, say so in one line and do not reuse an earlier item. A prize list names the laureate the day it is announced and stays through the announcement week. It comes off a week after the last prize.
+Counted goods (people rescued, recovered, found, or an outbreak closed) are noted inside the still-open roster lines when an agency publishes a new table. They do not receive a separate spotlight lane.
 
 **Emerging PIF** has three lanes. Keep them current. Do not pad with wallpaper. If a lane has nothing that meets the freshness rule, write “None this morning.” Do not carry forward.
 
@@ -63,7 +63,7 @@ A file can move from one list to the other as the feeds change. Silence is not c
 
 **Platform metrics** (locked):
 - Daily checklist for top-block decisions: confirm agency-counted, national platform dominance or previous-day still receiving national coverage, not purely local. Multiple qualifying files coexist.
-- Residual threshold: move to still-open after 2 mornings without leading presence or new updates.
+- Move to still-open after 2 mornings without leading presence or new updates.
 - Optional light quantitative layer: platform-days or 24h volume note may be added as context, never as a ranking factor.
 
 **UNGA / relief pass** (during the General Assembly only). After Politics, look once at OCHA, UNHCR, WFP, UNICEF, and the day’s UNGA schedule. A speech alone stays Politics. If a standing still-open file gets a new count or a named appeal, keep it on the roster and put one line under Understanding: who asked, for what caseload. If a war or famine not on the page gets both a humanitarian table and U.S. platform talk because of UN week, it may enter still-open or Emerging hazard. Table first.
@@ -107,7 +107,6 @@ Copy the printed prompt into Grok with today’s date. You get:
 
 - **PIF — on the platforms today**
 - **Top Surfacing PUF** — Politics / Policies / Understanding / Fun
-- **Positive PIF Spotlight**
 - **Emerging PIF** — hazard watch, discovery / tech / cure, and AI
 - **Local Filter** — default Monmouth / Middletown NJ
 - **What changed since yesterday**

@@ -24,11 +24,11 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
 **Top Surfacing PUF**
 
-- **Politics**: Epstein still circulating. Massie. Lutnick.
+- **Politics**: Epstein still circulating lower. Massie. Lutnick.
 - **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
 - **Understanding**: Hormuz traffic severely restricted (~11% baseline). Brent near $89. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
   - **Markets**: Brent near $89. AI valuation narrative.
-- **Fun**: #AvengersDoomsday circulating. Secret Wars. Chargers. Thor. Dune 3. Ethan. Sports. Good Friday.
+- **Fun**: Good Friday circulating. RED Friday. #AvengersDoomsday. Secret Wars. Chargers. Thor. Loki. Steve Rogers. Dune 3. Sports. Happy Friyay.
 
 **Positive PIF Spotlight**
 
@@ -45,19 +45,19 @@ Discovery / tech / cure:
 - AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
 
 AI — the cultural fight:
-- Anthropic/OpenAI safety and crypto-risk disclosures. Anthropic Claude Duet general availability. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback.
+- Anthropic/OpenAI safety and crypto-risk disclosures. Anthropic Claude Duet general availability. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback. Grok 4.8 surface.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Mostly sunny, high near **46–50°F**. Light winds. Clearer. No tropical system.
+Mostly sunny to increasing clouds, high near **47–50°F**. Light west winds. Clearer. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 294. Traffic still severely restricted (6 crossings so far today). Latest UKMTO Warning 252-26. Brent near $89. Platforms: #AvengersDoomsday, Secret Wars, Chargers, sports lead. Epstein still present but not dominating. Local mostly sunny.
+Hormuz Day 294. Traffic still severely restricted (6 crossings so far today). Latest UKMTO Warning 252-26. Brent near $89. Platforms: Good Friday, RED Friday, #AvengersDoomsday, Secret Wars, Chargers, Thor lead. Epstein dropped from top. Local mostly sunny.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment (Avengers), sports and Friday vibes lead surface today. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment (Avengers/Marvel), sports (Chargers), and Friday vibes lead surface today. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

@@ -40,12 +40,10 @@ Hazard watch:
 - None. NHC: no tropical cyclones at this time.
 
 Discovery / tech / cure:
-- Lattice strain in diamonds tunes silicon-vacancy defects for precision quantum sensors (SUTD, 7 Dec).
-- OpenAI manuscripts (4 Dec) claim construction of exotic four-spheres that disprove the smooth 4D Poincaré conjecture (one route Lean-checked; independent verification pending, Nature).
-- AI-assisted rediscovery of overlooked MXene 2D materials (Science, ~5 Dec).
+- None within the 7-day freshness window.
 
 AI — the cultural fight:
-- Anthropic/OpenAI safety and crypto-risk disclosures. Anthropic Claude Duet general availability. No practical threat to today’s encryption. Platforms treated as alarm; governments/companies urged faster migration. Artist copyright pushback. Grok 4.8 surface. 17 Dec AI/chip rally circulating.
+- Four states (Rhode Island, Kentucky, New Mexico, New Hampshire) sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause high-risk frontier AI until independent safety verification. Former researchers’ affidavits allege safety standards bent to stay competitive. Platforms circulating the legal fight and safety claims. Artist copyright pushback continues. 17 Dec AI/chip rally circulating.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
@@ -53,11 +51,11 @@ Mostly sunny to increasing clouds, high near **47–50°F**. Light west winds. C
 
 **What changed since yesterday**
 
-Hormuz Day 294. Traffic still severely restricted (6 crossings so far today). Latest UKMTO Warning 252-26. Brent near $89. Platforms: Good Friday, RED Friday, #AvengersDoomsday, Secret Wars, Chargers, Thor lead. 17 Dec market surge (S&P +3.19%, Nasdaq +4.14%, AI/chip-led) circulating. Epstein dropped from top. Local mostly sunny.
+Hormuz Day 294. Traffic still severely restricted (6 crossings so far today). Latest UKMTO Warning 252-26. Brent near $89. Platforms: Good Friday, RED Friday, #AvengersDoomsday, Secret Wars, Chargers, Thor lead. 17 Dec market surge (S&P +3.19%, Nasdaq +4.14%, AI/chip-led) circulating. AI lane updated to states lawsuit and researcher affidavits. Discovery lane cleared (none in 7-day window). Epstein dropped from top. Local mostly sunny.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment (Avengers/Marvel), sports (Chargers), Friday vibes, and 17 Dec AI/chip market surge lead surface today. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment (Avengers/Marvel), sports (Chargers), Friday vibes, and 17 Dec AI/chip market surge lead surface today. AI legal fight circulating. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

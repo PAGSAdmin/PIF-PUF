@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 18 December 2026
+# Daily reading — 19 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 18 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 19 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$89**. Day **294** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~11% of pre-crisis baseline; 7-day average ~9.3/day vs ~84.8; 6 crossings so far today). Latest UKMTO Warning 252-26 (17 Dec, tanker struck by unknown projectile outbound in Strait of Hormuz; crew safe). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$90**. Day **295** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10–12% of pre-crisis baseline; 7-day average ~10/day vs ~84.8; ~8–10 crossings so far today). Multiple UKMTO attack warnings on 17 Dec (including 252-26, tanker struck by unknown projectile outbound in Strait of Hormuz; crew safe). No new major alerts logged since. JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Epstein still circulating lower. Massie. Lutnick.
+- **Politics**: Massie still circulating. Melania. Lower Epstein.
 - **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
-- **Understanding**: Hormuz traffic severely restricted (~11% baseline). Brent near $89. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: 17 Dec surge — S&P 500 +3.19% (~7,197), Nasdaq +4.14% (~24,420), Dow +2.21% (+1,057). AI/chip-led (Nvidia ~+12%). Circulating. Brent near $89. AI valuation narrative.
-- **Fun**: Good Friday circulating. RED Friday. #AvengersDoomsday. Secret Wars. Chargers. Thor. Loki. Steve Rogers. Dune 3. Sports. Happy Friyay.
+- **Understanding**: Hormuz traffic severely restricted (~10–12% baseline). Brent near $90. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: 18 Dec continued rally — S&P 500 +1.46% (~7,301), Nasdaq +1.92% (~24,888), Dow +1.23%. Third straight gain after 17 Dec AI/chip-led surge. Markets closed today. Brent near $90.
+- **Fun**: College football heavy — Iowa, Indiana, Heupel, Neyland, Big 12, Cignetti, Hoover, Provo. Sports. #Caturday.
 
 **Emerging PIF**
 
@@ -39,19 +39,19 @@ Discovery / tech / cure:
 - None within the 7-day freshness window.
 
 AI — the cultural fight:
-- Four states (Rhode Island, Kentucky, New Mexico, New Hampshire) sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs to pause high-risk frontier AI until independent safety verification. Former researchers’ affidavits allege safety standards bent to stay competitive. Platforms circulating the legal fight and safety claims. Artist copyright pushback continues. 17 Dec AI/chip rally circulating.
+- Four states lawsuit against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs seeking pause on high-risk frontier AI until independent safety verification. Former researchers’ affidavits. Platforms circulating the legal fight. Artist copyright pushback continues. No new 72-hour desk action dominating.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Mostly sunny to increasing clouds, high near **47–50°F**. Light west winds. Clearer. No tropical system.
+Mostly cloudy to partly sunny, high near **41–42°F**. Northwest winds 5–10 mph. Cold overnight, low near **21–24°F**. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 294. Traffic still severely restricted (6 crossings so far today). Latest UKMTO Warning 252-26. Brent near $89. Platforms: Good Friday, RED Friday, #AvengersDoomsday, Secret Wars, Chargers, Thor lead. 17 Dec market surge (S&P +3.19%, Nasdaq +4.14%, AI/chip-led) circulating. AI lane updated to states lawsuit and researcher affidavits. Discovery lane cleared (none in 7-day window). Epstein dropped from top. Local mostly sunny.
+Hormuz Day 295. Traffic still severely restricted (~10/day). Brent near $90. Platforms shifted from Friday entertainment/Avengers to college football (Iowa, Indiana, Heupel, Neyland). 18 Dec market continued higher (third day of gains). Local colder, mostly cloudy ~41–42°F.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Entertainment (Avengers/Marvel), sports (Chargers), Friday vibes, and 17 Dec AI/chip market surge lead surface today. AI legal fight circulating. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. College football (Iowa, Indiana, Big 12) leads surface today. 18 Dec market gains still circulating. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

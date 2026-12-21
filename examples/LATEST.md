@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 19 December 2026
+# Daily reading — 21 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 19 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 21 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$90**. Day **295** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10–12% of pre-crisis baseline; 7-day average ~10/day vs ~84.8; ~8–10 crossings so far today). Multiple UKMTO attack warnings on 17 Dec (including 252-26, tanker struck by unknown projectile outbound in Strait of Hormuz; crew safe). No new major alerts logged since. JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$89.5–90**. Day **297** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10–11% of pre-crisis baseline; 7-day average ~9–11/day vs ~84.8; ~7–10 crossings in last 24h). Latest UKMTO Warning 257-26 (20/21 Dec: tanker struck by unknown projectile on the bow in Strait of Hormuz; fire extinguished; no casualties). Additional attack reports (cargo, tanker) in recent days. JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Massie still circulating. Melania. Lower Epstein.
+- **Politics**: Lower circulation. Massie, Melania earlier; NFL dominant.
 - **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
-- **Understanding**: Hormuz traffic severely restricted (~10–12% baseline). Brent near $90. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: 18 Dec continued rally — S&P 500 +1.46% (~7,301), Nasdaq +1.92% (~24,888), Dow +1.23%. Third straight gain after 17 Dec AI/chip-led surge. Markets closed today. Brent near $90.
-- **Fun**: College football heavy — Iowa, Indiana, Heupel, Neyland, Big 12, Cignetti, Hoover, Provo. Sports. #Caturday.
+- **Understanding**: Hormuz traffic severely restricted (~10–11% baseline). Brent near $89.5–90. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: 18 Dec closed higher (S&P +1.46% to ~7,301, Nasdaq +1.92% to ~24,888, Dow +1.23%). Third straight gain after AI/chip-led surge. Markets open today (normal session). Brent near $89.5–90. Holiday-shortened week ahead.
+- **Fun**: NFL heavy — Vikings, Lions, Kirk Cousins, #OnePride, Gibbs, Broncos, Steelers, Cowboys. Sports. Frankie Valli. #RHOP. #TheGildedAge.
 
 **Emerging PIF**
 
@@ -43,15 +43,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Mostly cloudy to partly sunny, high near **41–42°F**. Northwest winds 5–10 mph. Cold overnight, low near **21–24°F**. No tropical system.
+Sunny, high near **49–53°F**. West winds 10–15 mph, gusts up to 25–30 mph. Clear overnight, low near **28–34°F**. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 295. Traffic still severely restricted (~10/day). Brent near $90. Platforms shifted from Friday entertainment/Avengers to college football (Iowa, Indiana, Heupel, Neyland). 18 Dec market continued higher (third day of gains). Local colder, mostly cloudy ~41–42°F.
+Hormuz Day 297. New UKMTO Warning 257-26 (tanker projectile strike). Traffic still severely restricted. Brent near $89.5–90. Platforms shifted to NFL (Vikings, Lions, Kirk Cousins, #OnePride). Markets open after weekend close. Local sunny and milder ~49–53°F.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. College football (Iowa, Indiana, Big 12) leads surface today. 18 Dec market gains still circulating. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. NFL (Vikings, Lions, Broncos, Steelers) leads surface today. Prior market gains circulating. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

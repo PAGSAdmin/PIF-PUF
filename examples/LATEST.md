@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 21 December 2026
+# Daily reading — 22 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 21 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 22 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$89.5–90**. Day **297** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10–11% of pre-crisis baseline; 7-day average ~9–11/day vs ~84.8; ~7–10 crossings in last 24h). Latest UKMTO Warning 257-26 (20/21 Dec: tanker struck by unknown projectile on the bow in Strait of Hormuz; fire extinguished; no casualties). Additional attack reports (cargo, tanker) in recent days. JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$93.9**. Day **298** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10% of pre-crisis baseline; 7-day average ~8.6/day vs ~84.8; ~4–8 crossings in last 24h). Latest UKMTO Warnings including 259-26, 260-26, 261-26, 262-26 and 264 (21–22 Dec: multiple attacks on tankers and cargo vessels in Gulf of Oman and Northern Arabian Gulf; additional reports of fires and explosions on tankers in the Strait of Hormuz). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Lower circulation. Massie, Melania earlier; NFL dominant.
-- **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
-- **Understanding**: Hormuz traffic severely restricted (~10–11% baseline). Brent near $89.5–90. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: 18 Dec closed higher (S&P +1.46% to ~7,301, Nasdaq +1.92% to ~24,888, Dow +1.23%). Third straight gain after AI/chip-led surge. Markets open today (normal session). Brent near $89.5–90. Holiday-shortened week ahead.
-- **Fun**: NFL heavy — Vikings, Lions, Kirk Cousins, #OnePride, Gibbs, Broncos, Steelers, Cowboys. Sports. Frankie Valli. #RHOP. #TheGildedAge.
+- **Politics**: Lower circulation.
+- **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks; Brent higher.
+- **Understanding**: Hormuz traffic severely restricted (~10% baseline). Brent near $93.9. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: 22 Dec closed lower (S&P −0.42% to ~7,318, Nasdaq −1.08% to ~24,746, Dow −0.04%). Snapped prior winning streak after earlier AI/chip-led moves. Markets open today (normal session; after-hours ongoing). Brent near $93.9. Christmas Eve early close Thursday, closed Friday.
+- **Fun**: Zelda movie trailer dominates — Zelda, Ganondorf, Hyrule, BOTW, Beedle, Sam Neill. Sports secondary (InterLazio). Merry Christmas seasonal. Red Cross. SpaceX. #btsbestband.
 
 **Emerging PIF**
 
@@ -39,19 +39,19 @@ Discovery / tech / cure:
 - None within the 7-day freshness window.
 
 AI — the cultural fight:
-- Four states lawsuit against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese labs seeking pause on high-risk frontier AI until independent safety verification. Former researchers’ affidavits. Platforms circulating the legal fight. Artist copyright pushback continues. No new 72-hour desk action dominating.
+- None within the 7-day window. Prior states lawsuit circulating at lower volume. Artist copyright pushback continues.
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Sunny, high near **49–53°F**. West winds 10–15 mph, gusts up to 25–30 mph. Clear overnight, low near **28–34°F**. No tropical system.
+Partly cloudy to mostly clear, high near **47°F**. Winds light. Overnight low near **31–36°F**. No tropical system. Currently ~41°F.
 
 **What changed since yesterday**
 
-Hormuz Day 297. New UKMTO Warning 257-26 (tanker projectile strike). Traffic still severely restricted. Brent near $89.5–90. Platforms shifted to NFL (Vikings, Lions, Kirk Cousins, #OnePride). Markets open after weekend close. Local sunny and milder ~49–53°F.
+Hormuz Day 298. New UKMTO Warnings (259-26 through 264, multiple tanker/cargo attacks 21–22 Dec; reports of tanker fires/explosions in Hormuz). Traffic still severely restricted. Brent higher near $93.9. Platforms shifted to Zelda movie trailer (Zelda, Ganondorf dominant). Markets closed lower after prior gains. Local high near 47°F.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. NFL (Vikings, Lions, Broncos, Steelers) leads surface today. Prior market gains circulating. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Zelda movie trailer (Zelda, Ganondorf, related) leads surface today. Christmas seasonal. Markets mixed/lower. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

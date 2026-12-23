@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 22 December 2026
+# Daily reading — 23 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 22 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 23 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$93.9**. Day **298** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10% of pre-crisis baseline; 7-day average ~8.6/day vs ~84.8; ~4–8 crossings in last 24h). Latest UKMTO Warnings including 259-26, 260-26, 261-26, 262-26 and 264 (21–22 Dec: multiple attacks on tankers and cargo vessels in Gulf of Oman and Northern Arabian Gulf; additional reports of fires and explosions on tankers in the Strait of Hormuz). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$92**. Day **299** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10% of pre-crisis baseline; 7-day average ~8.7–8.9/day vs ~84.8; ~8–9 crossings in last 24h; 2–3 so far today UTC). Latest UKMTO Warnings through 264 and Advisory 263 (21–22 Dec: multiple attacks on tankers and cargo in Gulf of Oman and Northern Arabian Gulf). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
 - **Politics**: Lower circulation.
-- **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks; Brent higher.
-- **Understanding**: Hormuz traffic severely restricted (~10% baseline). Brent near $93.9. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: 22 Dec closed lower (S&P −0.42% to ~7,318, Nasdaq −1.08% to ~24,746, Dow −0.04%). Snapped prior winning streak after earlier AI/chip-led moves. Markets open today (normal session; after-hours ongoing). Brent near $93.9. Christmas Eve early close Thursday, closed Friday.
-- **Fun**: Zelda movie trailer dominates — Zelda, Ganondorf, Hyrule, BOTW, Beedle, Sam Neill. Sports secondary (InterLazio). Merry Christmas seasonal. Red Cross. SpaceX. #btsbestband.
+- **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
+- **Understanding**: Hormuz traffic severely restricted (~10% baseline). Brent near $92. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Markets open today (normal session). Previous close S&P ~7,318. Christmas Eve early close Thursday (1 p.m. ET), closed Friday. Brent near $92.
+- **Fun**: Clint Eastwood death dominates — Clint Eastwood, Gran Torino, Unforgiven, The Outlaw Josey Wales, Pale Rider, Dirty Harry, The Good. Zelda trailer residual. Christmas seasonal. Sports lower.
 
 **Emerging PIF**
 
@@ -43,15 +43,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Partly cloudy to mostly clear, high near **47°F**. Winds light. Overnight low near **31–36°F**. No tropical system. Currently ~41°F.
+Cloudy with rain developing, high near **60°F**. Currently ~41°F. Overnight into Christmas Eve with rain/drizzle and breezy conditions. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 298. New UKMTO Warnings (259-26 through 264, multiple tanker/cargo attacks 21–22 Dec; reports of tanker fires/explosions in Hormuz). Traffic still severely restricted. Brent higher near $93.9. Platforms shifted to Zelda movie trailer (Zelda, Ganondorf dominant). Markets closed lower after prior gains. Local high near 47°F.
+Hormuz Day 299. Traffic still severely restricted. Brent near $92. Platforms shifted to Clint Eastwood death (films dominating). Markets open normal session. Local turning wetter and milder near 60°F high.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Zelda movie trailer (Zelda, Ganondorf, related) leads surface today. Christmas seasonal. Markets mixed/lower. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Clint Eastwood death (related films) leads surface today. Christmas seasonal. Markets open. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

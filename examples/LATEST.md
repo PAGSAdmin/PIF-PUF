@@ -43,15 +43,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Rain and possible thunderstorms, high near **65°F**. Breezy south winds 15–20 mph, gusts to 45 mph. 100% chance of precipitation. Christmas Day cooler with possible rain/snow mix early, high near 39°F. No tropical system.
+Severe Christmas Eve storm: heavy rain (1.5–3+ inches locally, higher in northern NJ), strong winds with gusts to 50–67 mph statewide, flooding and road closures (including in Monmouth County), power outages (tens of thousands statewide; thousands in Monmouth), flash flood and wind advisories, statewide state of emergency. High near **65°F**. Christmas Day cooler with possible light mix early, high near 39°F. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 300. New UKMTO Warnings 267-26 through 269-26 (24 Dec attacks on tanker/tug/cargo). Traffic still severely restricted (3 crossings). Brent near $90.6. Platforms fully seasonal Christmas (Christmas, Santa dominant). Markets early close Christmas Eve, closed Friday. Local heavy rain, high near 65°F.
+Hormuz Day 300. New UKMTO Warnings 267-26 through 269-26 (24 Dec attacks on tanker/tug/cargo). Traffic still severely restricted (3 crossings). Brent near $90.6. Platforms fully seasonal Christmas (Christmas, Santa dominant). Markets early close Christmas Eve, closed Friday. Local severe Christmas Eve storm with heavy rain, high winds, flooding and outages.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Christmas seasonal (Christmas, Santa, Feliz Navidad) leads surface today. Markets closed for holiday. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Christmas seasonal (Christmas, Santa, Feliz Navidad) leads surface today. Markets closed for holiday. Politics secondary. Open files background. Local NJ storm severe but not platform-dominant.
 
 **PIF — still open, platforms moved on**
 

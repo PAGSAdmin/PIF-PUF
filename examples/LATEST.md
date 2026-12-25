@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 23 December 2026
+# Daily reading — 24 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 23 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 24 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$92**. Day **299** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~10% of pre-crisis baseline; 7-day average ~8.7–8.9/day vs ~84.8; ~8–9 crossings in last 24h; 2–3 so far today UTC). Latest UKMTO Warnings through 264 and Advisory 263 (21–22 Dec: multiple attacks on tankers and cargo in Gulf of Oman and Northern Arabian Gulf). JMIC Advisory Note 121 (10 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$90.6**. Day **300** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~9% of pre-crisis baseline; 7-day average ~7.7/day vs ~84.8; 3 crossings on 24 Dec UTC: 1 inbound, 2 outbound, none tankers). Latest UKMTO Warnings 267-26, 268-26, 269-26 (24 Dec: attacks involving tanker, tug and cargo in Gulf of Oman and Strait of Hormuz; one tanker incident with casualties reported). JMIC Advisory Update 125 (24 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
 - **Politics**: Lower circulation.
 - **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
-- **Understanding**: Hormuz traffic severely restricted (~10% baseline). Brent near $92. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Markets open today (normal session). Previous close S&P ~7,318. Christmas Eve early close Thursday (1 p.m. ET), closed Friday. Brent near $92.
-- **Fun**: Clint Eastwood death dominates — Clint Eastwood, Gran Torino, Unforgiven, The Outlaw Josey Wales, Pale Rider, Dirty Harry, The Good. Zelda trailer residual. Christmas seasonal. Sports lower.
+- **Understanding**: Hormuz traffic severely restricted (~9% baseline). Brent near $90.6. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
+  - **Markets**: Christmas Eve early close Thursday (1 p.m. ET). Closed Friday. Previous close S&P ~7,318. Brent near $90.6.
+- **Fun**: Christmas seasonal dominates — Christmas, Santa, Feliz Navidad, Happy Holidays, Merry Xmas. Sports secondary (#ProBowlVote, NFL). Clint Eastwood lower volume.
 
 **Emerging PIF**
 
@@ -43,15 +43,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Cloudy with rain developing, high near **60°F**. Currently ~41°F. Overnight into Christmas Eve with rain/drizzle and breezy conditions. No tropical system.
+Rain and possible thunderstorms, high near **65°F**. Breezy south winds 15–20 mph, gusts to 45 mph. 100% chance of precipitation. Christmas Day cooler with possible rain/snow mix early, high near 39°F. No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 299. Traffic still severely restricted. Brent near $92. Platforms shifted to Clint Eastwood death (films dominating). Markets open normal session. Local turning wetter and milder near 60°F high.
+Hormuz Day 300. New UKMTO Warnings 267-26 through 269-26 (24 Dec attacks on tanker/tug/cargo). Traffic still severely restricted (3 crossings). Brent near $90.6. Platforms fully seasonal Christmas (Christmas, Santa dominant). Markets early close Christmas Eve, closed Friday. Local heavy rain, high near 65°F.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Clint Eastwood death (related films) leads surface today. Christmas seasonal. Markets open. Politics secondary. Open files background.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Christmas seasonal (Christmas, Santa, Feliz Navidad) leads surface today. Markets closed for holiday. Politics secondary. Open files background.
 
 **PIF — still open, platforms moved on**
 

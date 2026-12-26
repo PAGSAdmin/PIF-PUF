@@ -5,13 +5,13 @@ PUF = Politics, Policies, Understanding, Fun.
 
 ---
 
-# Daily reading — 25 December 2026
+# Daily reading — 26 December 2026
 
 PIF (Population Impact Factor) is the numbered caseload watch: agency-counted shocks that dominate U.S. platforms that day, plus standing files whose counted caseload has not closed.  
 PUF (Politics, Policies, Understanding, Fun) is the unnumbered surfacing of the debates and context around those shocks.
 
 Generated in the disclosed Grok collaboration.  
-Sources checked the morning of 25 December 2026. Numbers move; this is a snapshot, not a wire service.
+Sources checked the morning of 26 December 2026. Numbers move; this is a snapshot, not a wire service.
 
 Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 
@@ -20,15 +20,15 @@ Local filter: Monmouth / Middletown NJ. Fork the repo to change place or lanes.
 **PIF — on the platforms today**
 
 1) **Strait of Hormuz / Iran war file** → **Cat 4** + **! EMERGENCY WARNING**  
-   Brent near **$90.8**. Day **301** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~6.9/day vs ~84.8; ~5 crossings in last 24h). Latest UKMTO Warnings 267-26, 268-26, 269-26 (24 Dec: attacks involving tanker, tug and cargo in Gulf of Oman and Strait of Hormuz). JMIC Advisory Update 125 (24 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
+   Brent near **$90.8**. Day **302** since 28 February (hormuz.now). AIS-visible commercial transits remain severely restricted (~8% of pre-crisis baseline; 7-day average ~7.1/day vs ~84.8; none yet today as of early UTC). Latest UKMTO Warning 270-26 (25 Dec: attack on tanker in Northern Arabian Gulf). Prior Warnings 267-26, 268-26, 269-26 (24 Dec: attacks involving tanker, tug and cargo in Gulf of Oman and Strait of Hormuz). JMIC Advisory Update 125 (24 Dec). Threat level SEVERE. Ongoing tanker attack reports across Gulf waters. Iran continues to require coordination for passage. Strait remains effectively closed / severely restricted to normal commercial traffic. Defense Department standing: **21** U.S. service members killed, **865** wounded in Iran-related operations.
 
 **Top Surfacing PUF**
 
-- **Politics**: Lower circulation.
+- **Politics**: Lower circulation. Cuba circulating.
 - **Policies**: Continued oil market pressure from Hormuz restrictions and tanker attacks.
 - **Understanding**: Hormuz traffic severely restricted (~8% baseline). Brent near $90.8. Ebola (ECDC cut: DRC **12,021** confirmed cases, **5,904** deaths).
-  - **Markets**: Closed Friday (Christmas Day). Previous close S&P ~7,318. Brent near $90.8.
-- **Fun**: Christmas seasonal dominates — Christmas (~12M posts), Santa, Feliz Navidad. Sports secondary (NFL Christmas games: Texans, Eagles, Ertz, CJ Stroud, Tanner McKee). 
+  - **Markets**: Closed Saturday. Previous close S&P ~7,318. Brent near $90.8.
+- **Fun**: Christmas seasonal fading. Sports rising — Rams, Seahawks, Stafford, Broncos, Bills, Josh Allen. Harry Potter circulating. 
 
 **Emerging PIF**
 
@@ -43,15 +43,15 @@ AI — the cultural fight:
 
 **Local Filter** (Monmouth / Middletown NJ)
 
-Christmas Day: rain likely early (possibly mixed with snow), then clearing to mostly sunny. High near **40°F**. Breezy west winds 15–20 mph, gusts to 40 mph. Flood watch ending. Aftermath of severe Christmas Eve storm (heavy rain, high winds, flooding, road closures, power outages). No tropical system.
+Mostly sunny, high near **47°F**. Southwest winds 5–10 mph. Clearing after severe Christmas Eve storm (heavy rain, high winds, flooding, road closures, power outages). No tropical system.
 
 **What changed since yesterday**
 
-Hormuz Day 301. Traffic still severely restricted. Brent near $90.8. Platforms remain fully seasonal Christmas (Christmas, Santa dominant) with NFL Christmas games secondary. Markets closed Christmas Day. Local clearing after severe Christmas Eve storm; high near 40°F.
+Hormuz Day 302. New UKMTO Warning 270-26 (25 Dec tanker attack, Northern Arabian Gulf). Traffic still severely restricted. Brent near $90.8. Platforms shifting from pure Christmas seasonal toward sports (NFL: Rams, Seahawks, Broncos, Bills). Markets closed. Local mostly sunny, high near 47°F.
 
 **Signal vs Noise note**
 
-U.S. platforms: Hormuz remains standing file but does not dominate trends. Christmas seasonal (Christmas, Santa, Feliz Navidad) leads surface today. Markets closed for holiday. Politics secondary. Open files background. Local NJ recovering from Christmas Eve storm.
+U.S. platforms: Hormuz remains standing file but does not dominate trends. Christmas seasonal fading; sports (NFL) and Harry Potter leading surface. Markets closed for weekend. Politics secondary (Cuba circulating). Open files background. Local NJ clearing after Christmas Eve storm.
 
 **PIF — still open, platforms moved on**
 
